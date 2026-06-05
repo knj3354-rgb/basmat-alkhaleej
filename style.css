@@ -1,0 +1,189 @@
+body{
+    margin:0;
+    background:#111;
+    color:white;
+    font-family:Tahoma, Arial;
+    text-align:center;
+    direction:rtl;
+}
+
+nav{
+    background:#000;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:15px 40px;
+    position:sticky;
+    top:0;
+}
+
+.logo{
+    color:#D4AF37;
+    font-size:30px;
+    font-weight:bold;
+}
+
+nav ul{
+    list-style:none;
+    display:flex;
+    gap:25px;
+    margin:0;
+    padding:0;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    font-size:18px;
+}
+
+nav a:hover{
+    color:#D4AF37;
+}
+
+header{
+    background:
+    linear-gradient(
+    rgba(0,0,0,0.85),
+    rgba(0,0,0,0.85)
+    ),
+    url("https://images.unsplash.com/photo-1512453979798-5ea266f8880c?q=80&w=1600");
+
+    background-size:cover;
+    background-position:center;
+
+    padding:160px 20px;
+}
+
+header h1{
+    color:#D4AF37;
+    font-size:65px;
+    margin-bottom:10px;
+}
+
+header p{
+    font-size:22px;
+}
+
+button{
+    background:#D4AF37;
+    color:black;
+    border:none;
+    padding:15px 35px;
+    font-size:18px;
+    border-radius:12px;
+    cursor:pointer;
+}
+
+button:hover{
+    transform:scale(1.05);
+}
+
+section{
+    padding:50px 20px;
+}
+
+section h2{
+    color:#D4AF37;
+    margin-bottom:25px;
+}
+
+.service,
+.advantage,
+.about-box{
+    width:80%;
+    max-width:700px;
+    margin:15px auto;
+    background:#1d1d1d;
+    padding:20px;
+    border-radius:15px;
+    font-size:20px;
+}
+
+.service:hover,
+transition:0.4s;
+cursor:pointer;
+.advantage:hover{transition:0.4s;
+cursor:pointer;
+    background:#252525;
+}
+
+footer{
+    background:#000;
+    padding:40px;
+}
+
+footer h3{
+    color:#D4AF37;
+}
+.whatsapp{
+    position:fixed;
+    bottom:20px;
+    left:20px;
+    z-index:999;
+}
+
+    width:65px;
+    height:65px;
+
+    background:#25D366;
+
+    border-radius:50%;
+
+    display:flex;
+    align-items:center;
+    justify-content:center;
+
+    text-decoration:none;
+
+    z-index:9999;
+
+    transition:0.3s;
+}
+
+.whatsapp:hover{
+    transform:scale(1.1);
+}
+.whatsapp img{
+    width:35px;
+    height:35px;
+}
+stats{
+    display:flex;
+    justify-content:center;
+    gap:20px;
+    flex-wrap:wrap;
+    margin-top:-40px;
+}
+
+.stat-box{
+    background:#1d1d1d;
+    width:220px;
+    padding:25px;
+    border-radius:15px;
+    box-shadow:0 0 15px rgba(0,0,0,.4);
+}
+
+.stat-box h3{
+    color:#D4AF37;
+    font-size:35px;
+    margin:0;
+}
+
+.stat-box p{
+    margin-top:10px;
+}
+.logo{
+    display:flex;
+    align-items:center;
+    gap:12px;
+    color:#D4AF37;
+    font-size:30px;
+    font-weight:bold;
+}
+
+.logo-img{
+    width:70px;
+    height:70px;
+    object-fit:contain;
+}
